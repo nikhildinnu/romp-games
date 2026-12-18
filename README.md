@@ -29,7 +29,7 @@ product is separate from this repository.
 Romp is a static website. Open it in Chrome on an Android tablet, allow the camera, and optionally connect the tablet
 to your TV over USB-C → HDMI. The camera requires **HTTPS** or `localhost`.
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fharsha20599%2Fromp&project-name=romp-demo&repository-name=romp-demo)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fnikhildinnu%2Fromp-games&project-name=romp-games&repository-name=romp-games)
 
 Deploy the repository, open the resulting HTTPS link on your tablet, and use Chrome's **Add to Home screen** option.
 Stand back until your whole body is visible. Point at a button and close your fist to press; holding still is also
@@ -43,8 +43,8 @@ Use a well-lit room so the camera can follow your hands.
 Requires Node.js 22+ and Git.
 
 ```bash
-git clone https://github.com/harsha20599/romp.git
-cd romp
+git clone https://github.com/nikhildinnu/romp-games.git
+cd romp-games
 npm install
 npm run dev       # http://localhost:5180; add ?sim for mouse/keyboard play without a camera
 npm run check     # input, progression, and demo checks, then TypeScript
